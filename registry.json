@@ -58,6 +58,12 @@
       "description": "实时查看客户端、API 密钥，以及这些请求实际打到的渠道。",
       "versions": [
         {
+          "version": "0.4.0",
+          "url": "https://github.com/looplj/axonhub-plugins/releases/download/request-live/v0.4.0/request-live-0.4.0.axplugin",
+          "sha256": "140a9621d3179bfc3dba1327dc7071bf58b3c77e1497e7e383c94e9436953a57",
+          "axonhubVersion": "^1.0.0"
+        },
+        {
           "version": "0.3.0",
           "url": "https://github.com/looplj/axonhub-plugins/releases/download/request-live/v0.3.0/request-live-0.3.0.axplugin",
           "sha256": "b02c571582840027b86a951add832c5a1184146754381624d39b39186094ff7b",
