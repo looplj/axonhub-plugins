@@ -4,8 +4,14 @@
     {
       "id": "local.day-card",
       "name": "每日用量卡",
-      "description": "移植自 magpie 的每日用量卡。把一天的用量画成小票：费用、连续天数、每把 API Key 及其模型。数字用服务端聚合，不拉取用量明细。",
+      "description": "移植自 magpie 的每日用量卡。把一天、一周或一个月的用量画成小票：费用、连续天数、每把 API Key 及其模型。数字用服务端聚合，不拉取用量明细。",
       "versions": [
+        {
+          "version": "0.2.0",
+          "url": "https://github.com/looplj/axonhub-plugins/releases/download/day-card/v0.2.0/day-card-0.2.0.axplugin",
+          "sha256": "bd1beaa1ebb3fef5c9fd67d0a5a8d1a35f763d3fcd088ff86f36bdbab8fd7bfb",
+          "axonhubVersion": "^1.0.0"
+        },
         {
           "version": "0.1.0",
           "url": "https://github.com/looplj/axonhub-plugins/releases/download/day-card/v0.1.0/day-card-0.1.0.axplugin",
